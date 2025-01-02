@@ -10,7 +10,7 @@
 
 ***
 
-### Server NetEvents (client->server / server->server)
+### Server NetEvents (primarily server->server)
 [Click Here](https://github.com/SteakHarpyie59/sh59_keysystem_V2/wiki/Server-NetEvents)
 
 ***
