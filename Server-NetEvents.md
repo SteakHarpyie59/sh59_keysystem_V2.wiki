@@ -2,7 +2,7 @@
 + No compatibility issues when upgrading from V1
 + 3 New Events added, which may be used to replace deprecated Events.
 ```
-**All Code examples (snippets) are for client-side scripts, but with some modification it is also possible to use them in server-side scripts.**
+**All Code examples (snippets) are for client-side scripts.**
 
 ***
 
