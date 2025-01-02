@@ -8,7 +8,7 @@
 
 ### sh59_KeySystem:GetSharedCars
 - *Gets LUA-Table of all vehicles to which the player has a key.*
-- **args:** none (gets source ID automatic)
+- **args:** none
 - **callback:** result table of owned keys from Database (key_id / user / plate / amount)
 
 **Code Example:**
@@ -28,7 +28,7 @@ end)
 
 ### sh59_KeySystem:GetOwnedVehicles
 - *Gets LUA-Table of all vehicles, that the player owns.*
-- **args:** none (gets source ID automatic)
+- **args:** none
 - **callback:** result table of owned vehicles from Database ("owned_vehicles" Table)
 
 **Code Example:**
@@ -52,7 +52,7 @@ end)
 
 ### sh59_KeySystem:CheckIfShared
 - *Checks if player has a key to a vehicle.*
-- **args:** plate + (source ID (automatic))
+- **args:** plate
 - **callback:** true / false
 
 **Code Example:**
